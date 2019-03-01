@@ -9,7 +9,7 @@ Symphony Soundbite development board
 
 Steps to run serial communication with the Soundbite board:
 * Clone workspace 
-git clone https://github.com/lbartosik/symphony-soundbite.git
+**git clone https://github.com/lbartosik/symphony-soundbite.git**
 
-* Point
+* Start Symphony Studio IDE and set its workspace to the cloned one.
 
