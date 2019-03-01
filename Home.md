@@ -7,9 +7,9 @@ Symphony Soundbite development board
 
 
 
-Steps to run serial communication:
-1. Clone workspace 
+Steps to run serial communication with the Soundbite board:
+* Clone workspace 
 git clone https://github.com/lbartosik/symphony-soundbite.git
 
-Point
+* Point
 
