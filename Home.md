@@ -18,3 +18,6 @@ Steps to run serial communication with the Soundbite board:
 * Run **OpenOCD** (Open On-Chip Debugger) and start debugging of **Main** (debugger will stop at function **main**).
 
 ![](https://i.ibb.co/w7qRp0f/studio.jpg)
+
+* Setup UART configuration to baud rate 9600, 8 data bits, 1 stop bit, parity off, flow control off
+and let the debugger run by pressing **Resume**. And voila wheel invented once again.
