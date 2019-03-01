@@ -21,3 +21,5 @@ Steps to run serial communication with the Soundbite board:
 
 * Setup UART configuration to baud rate 9600, 8 data bits, 1 stop bit, parity off, flow control off
 and let the debugger run by pressing **Resume**. And voila wheel invented once again.
+
+![](https://i.ibb.co/bRHbDT2/console.jpg)
