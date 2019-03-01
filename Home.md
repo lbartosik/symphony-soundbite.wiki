@@ -1,3 +1,5 @@
+
+***
 Welcome to the symphony-soundbite wiki!
 
 Symphony Soundbite development board
@@ -9,9 +11,5 @@ Steps to run serial communication:
 1. Clone workspace 
 git clone https://github.com/lbartosik/symphony-soundbite.git
 
-2. Point
-
-
-
-
+Point
 
