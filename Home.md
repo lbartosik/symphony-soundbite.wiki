@@ -16,3 +16,5 @@ Steps to run serial communication with the Soundbite board:
 * Clean and compile **dsp_crt0** and **Main** projects.
 
 * Run **OpenOCD** (Open On-Chip Debugger) and start debugging of **Main** (debugger will stop at function **main**).
+
+![](https://i.ibb.co/w7qRp0f/studio.jpg)
