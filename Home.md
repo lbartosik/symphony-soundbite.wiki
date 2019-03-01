@@ -1,6 +1,6 @@
 
 ***
-Welcome to the symphony-soundbite wiki!
+Welcome to the Symphony Soundbite wiki!
 
 Symphony Soundbite development board with modifications for software UART
 ![](https://i.ibb.co/Wxy6KJd/IMG-20190301-154943.jpg)
