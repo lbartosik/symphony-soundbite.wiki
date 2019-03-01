@@ -13,3 +13,6 @@ Steps to run serial communication with the Soundbite board:
 
 * Start Symphony Studio IDE and set its workspace to the cloned one.
 
+* Clean and compile **dsp_crt0** and **Main** projects.
+
+* Run **OpenOCD** (Open On-Chip Debugger) and start debugging of **Main** (debugger will stop at function **main**).
